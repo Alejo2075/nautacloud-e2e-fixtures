@@ -1,0 +1,1 @@
+{ "name": "fixture-fails", "private": true, "scripts": { "build": "node build.js" } }
